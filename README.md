@@ -193,8 +193,8 @@ This platform can be applied to:
 
 ## 👥 Contributors  
 
-- **Adharsh U** – Data Engineering, Azure ML, AI Predictions, DevOps Automation  
-- **Savio Joseph Francis** – Power BI Dashboards, ESG KPI Visualizations, Reporting
+- **Vaishali V** – Data Engineering, Azure ML, AI Predictions, DevOps Automation  
+- **Shivali V** – Power BI Dashboards, ESG KPI Visualizations, Reporting
 
 ## 📝 License
 
